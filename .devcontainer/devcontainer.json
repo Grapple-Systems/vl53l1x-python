@@ -1,0 +1,14 @@
+{
+	"name": "vl53l1x-python",
+
+    "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+
+	"features": {
+		"ghcr.io/devcontainers/features/python:1": {}
+	},
+
+	"remoteEnv": {
+		"PODMAN_USERNS": "keep-id"
+	},
+	"containerUser": "vscode"
+}
